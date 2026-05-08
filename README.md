@@ -1,2 +1,7 @@
-# demo-estudio-juridico-ailin-pappano-asoc
-Demo web para Estudio Jurídico Ailin Pappano &amp; Asoc. — diseñada por eterlab.
+# Estudio Jurídico Ailin Pappano & Asoc.
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
